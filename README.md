@@ -37,5 +37,8 @@ The crack-time estimate is a simplified educational model, not a reliable predic
 - Deploy using GitHub Pages.
 
 
+## Live Demo
+
+Try the Password Strength Checker here: [Open Live Demo](https://ridhvisharma-coder.github.io/password-strength-checker/)
 
 Created as a cybersecurity learning project.
