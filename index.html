@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Strength Checker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="javasc.js" defer></script>
+</head>
+<body>
+
+    <main class="container">
+        <h1>Password Strength Checker</h1>
+        <p>Find out how strong your password is.</p>
+
+        <label for="password">Enter your password</label>
+
+        <div class="password-box">
+            <input
+                type="password"
+                id="password"
+                placeholder="Enter password"
+                autocomplete="new-password"
+            >
+            <button type="button" id="togglePassword">
+                Show
+            </button>
+        </div>
+
+        <div class="strength-info">
+            <span id="strengthText">No password entered</span>
+            <span id="scoreText">0/5</span>
+        </div>
+
+        <div class="strength-bar">
+            <div id="strengthFill"></div>
+        </div>
+
+        <h3>Password requirements</h3>
+
+<ul class="requirements-grid">
+    <li id="length">At least 12 characters</li>
+    <li id="lowercase">A lowercase letter</li>
+    <li id="uppercase">An uppercase letter</li>
+    <li id="number">A number</li>
+    <li id="symbol">A special character</li>
+</ul>
+
+        <p id="feedback">Start typing to check your password.</p>
+
+        <div class="security-info">
+    <p id="commonWarning"></p>
+    <p id="crackTime">
+        Estimated time to crack: Not available
+    </p>
+</div>
+
+    </main>
+ 
+
+
+</body>
+</html>
