@@ -138,8 +138,8 @@ passwordInput.addEventListener("input", function () {
     // Check common passwords and simple predictable patterns
     const normalizedPassword = password.toLowerCase();
     const isCommon = commonPasswords.includes(normalizedPassword);
-    const hasPredictablePattern = /1234|abcd|qwerty/i.test(normalizedPassword);
-
+    const hasPredictablePattern =
+    /password|123|1234|abcd|qwerty|admin|welcome/i.test(normalizedPassword);
     if (isCommon || hasPredictablePattern) {
         commonWarning.textContent =
             "Warning: A listed common password or predictable pattern was detected.";
@@ -147,6 +147,10 @@ passwordInput.addEventListener("input", function () {
         commonWarning.textContent =
             "No listed pattern detected. This does not guarantee security.";
     }
+    if (isCommon || hasPredictablePattern) {
+    strengthText.textContent = "Weak — predictable";
+    strengthFill.style.backgroundColor = "#f16161";
+   }
 
     crackTime.textContent =
         "Illustrative crack-time estimate: " + estimateCrackTime(password) +
